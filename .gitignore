@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+data/
+data_smoke/
+outputs_smoke/
+outputs/models/
+whatsapp_send/
+whatsapp_received/
+.DS_Store
+outputs/scores/
+GUIDE.md
